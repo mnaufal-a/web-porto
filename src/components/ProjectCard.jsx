@@ -5,7 +5,7 @@ function ProjectCard({ project, onSelect }) {
         <img
           src={project.image}
           alt={project.title}
-          className="h-40 w-full object-cover"
+          className="h-40 w-full object-contain"
         />
       ) : (
         <div className="flex h-40 items-center justify-center bg-[#f9cfae] px-4">
