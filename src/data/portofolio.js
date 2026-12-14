@@ -80,7 +80,7 @@ export const projects = [
     links: [
       { label: 'GitHub', url: 'https://github.com/mnaufal-a/first-ecommerce-next.js' },
     ],
-    image: "images/first.png",
+    image: "/images/first.png",
   },
   {
     title: 'Kopi-Fall',
