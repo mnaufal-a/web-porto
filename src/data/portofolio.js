@@ -73,7 +73,7 @@ export const projects = [
   {
     title: 'E-Commerce Platform',
     description:
-      'Platform e-commerce dengan login Google OAuth, upload gambar produk, dan deployment di Vercel.',
+      'Platform e-commerce dengan login Google, upload produk, dan deploy di Vercel.',
     detail:
       'Platform e-commerce dengan login Google OAuth, upload gambar produk, dan deployment di Vercel.',
     tags: ['Next.js', 'Prisma', 'MySQL', 'NextAuth'],
